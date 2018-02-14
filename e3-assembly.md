@@ -5,12 +5,12 @@ Required Tools
 Building the E3 CNC Engraver 
 
 1. Z Spindle Mount Assembly
-2. <<Missing>>
+2. ((Missing Chapter))
 3. Frame Assembly 
 4. Gantry Assembly
 5. Adding the Gantry Electronics and GT2 Pulleys
 6. Installing the Gantry 
-7. Installing the Y Carriage
+7. [[Installing the Y Carriage|installing-the-y-carriage]]
 8. Adding the Belts 
 9. Adding the Table (Spoil board)
 10. Initial setup
