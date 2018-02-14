@@ -15,6 +15,7 @@ Parts for gantry assembly include:
 
 1. Place 1 of the Y rail stops with and retain with 2 M4 x 25 screws and nuts. Please note the orientation. The stop should cover the ends of the Y rail keeping them in place.
 
+
 2. Gently insert the top rod thru the gantry thru the Y rail supports and into the gantry side.
 
 3. Gently place the Y carriage onto the rods so that the SG20U bearings are riding on top of the top Y rail. Then gently insert the bottom Y rail thru the gantry and over the bottom SG20 bearings thru the Y rail supports and into the gantry side.
