@@ -17,10 +17,17 @@ Building the E3 CNC Engraver
 11. E3 Quick Start Guide  
 
 Axis definitions and home location 
+
 Mounting the work
+
 Tips for cutting with the E3 
+
 Appendix
+
 Warranty and Return Policy
+
 Complete Part List 
+
 Other Parts  
+
 Plywood Parts with diagrams
