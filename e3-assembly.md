@@ -1,7 +1,11 @@
 Specifications
+
 Getting Started 
+
 Safety First
+
 Required Tools
+
 Building the E3 CNC Engraver 
 
 1. Z Spindle Mount Assembly
